@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "quant-studio",
+  "wave": "W2",
+  "role": "QuantCooks — Higgsfield AI 3D/Video + Full ArtCraft Adobe/CapCut/Figma Rust/WASM Creative Suite (Godot, Bevy, Babylon.js, TripoSR, OpenCut, Graphite)",
+  "domains": [
+    "cooks.quantrinity.in"
+  ],
+  "ports": {
+    "web": 3007,
+    "api": 4260
+  },
+  "databases": [
+    "quant_studio"
+  ],
+  "natsPrefix": "quant.studio",
+  "mcpEndpoint": "/mcp",
+  "upstreams": [
+    {
+      "repo": "storytold/photocraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/vectorcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/soundcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/figcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/designcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "storytold/anicraft",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "OpenCut-app/OpenCut",
+      "license": "MIT",
+      "pattern": "hard-ui-fork"
+    },
+    {
+      "repo": "GraphiteEditor/Graphite",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "godotengine/godot",
+      "license": "MIT",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "bevyengine/bevy",
+      "license": "MIT OR Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "BabylonJS/Babylon.js",
+      "license": "Apache-2.0",
+      "pattern": "pinned-crate"
+    },
+    {
+      "repo": "VAST-AI-Research/TripoSR",
+      "license": "MIT",
+      "pattern": "pinned-crate"
+    }
+  ]
+}

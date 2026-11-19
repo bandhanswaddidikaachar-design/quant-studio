@@ -1,0 +1,21 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION — quant-studio
+================================================================
+This repository adheres strictly to QuantOS Permissive License Policy.
+All upstream open-source copyrights and licenses are preserved below:
+
+- storytold/photocraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/lightcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/vectorcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/filmcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/effectcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/soundcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/figcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/designcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/cadcraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- storytold/anicraft (MIT OR Apache-2.0) [integration: pinned-crate]
+- OpenCut-app/OpenCut (MIT) [integration: hard-ui-fork]
+- GraphiteEditor/Graphite (MIT OR Apache-2.0) [integration: pinned-crate]
+- godotengine/godot (MIT) [integration: pinned-crate]
+- bevyengine/bevy (MIT OR Apache-2.0) [integration: pinned-crate]
+- BabylonJS/Babylon.js (Apache-2.0) [integration: pinned-crate]
+- VAST-AI-Research/TripoSR (MIT) [integration: pinned-crate]
