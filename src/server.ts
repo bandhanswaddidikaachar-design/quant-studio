@@ -49,6 +49,7 @@ import {
   type SplitClipInput,
   type TrimClipInput,
 } from './opencut-timeline.js';
+import { renderQuantStudioHtml } from './quant-studio-ui.js';
 
 export const DEFAULT_QUANT_STUDIO_PORT = 4260;
 
@@ -296,6 +297,19 @@ export function createQuantStudioServer(
     const pathname = parsedUrl.pathname;
 
     try {
+      // GET / — Standalone QuantCooks Studio Luxury Obsidian Web UI
+      if ((method === 'GET' || method === 'HEAD') && (pathname === '/' || pathname === '')) {
+        const html = renderQuantStudioHtml();
+        res.writeHead(200, {
+          'content-type': 'text/html; charset=utf-8',
+          'cache-control': 'no-store',
+          'x-powered-by': 'QuantStudio/3.0',
+        });
+        if (method === 'HEAD') res.end();
+        else { res.write(html); res.end(); }
+        return;
+      }
+
       // GET /health
       if (method === 'GET' && pathname === '/health') {
         const engines = registry.listEngines();
