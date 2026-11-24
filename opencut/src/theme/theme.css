@@ -1,0 +1,48 @@
+/**
+ * QuantCooks Sovereign Obsidian Theme Styles
+ */
+
+@layer base {
+  :root {
+    --color-canvas: #000000;
+    --color-panel: #16181C;
+    --color-elevated: #202327;
+    --color-hover: #26292E;
+    --color-border: #2F3336;
+    --color-border-strong: #3E4247;
+    --color-text-primary: #EFF3F4;
+    --color-text-secondary: #71767B;
+    --color-text-muted: #53585E;
+    --color-accent-primary: #FF6B35;
+    --color-accent-secondary: #1D9BF0;
+    --color-success: #00BA7C;
+    --color-danger: #F91880;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-text-primary);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #16181C;
+}
+::-webkit-scrollbar-thumb {
+  background: #2F3336;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3E4247;
+}
